@@ -4,18 +4,18 @@
 
 Start a timer for a client, switch to another job and come back later. Engagement Timer keeps a local record of each switch so you can review your hours before copying them into Excel. No account, online activation or team sync.
 
-[Download the preview](https://github.com/whymen/engagement-timer-free/releases/tag/v3.4.0-preview.1) · [Licence](LICENSE.md) · [For organisations](COMMERCIAL-LICENSE.md) · [Privacy and storage](PRIVACY.md)
+[Download the preview](https://github.com/whymen/engagement-timer-free/releases/tag/v3.4.0-preview.2) · [Licence](LICENSE.md) · [For organisations](COMMERCIAL-LICENSE.md) · [Privacy and storage](PRIVACY.md)
 
 ## Choose your download
 
 | Edition | How to start | Best for |
 | --- | --- | --- |
-| [Portable Web · ZIP](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.1/Engagement-Timer-Free-3.4.0-Portable-Web-preview.zip) | Extract and open **engagement-timer.html** in a recent Edge or Chrome desktop browser. | Trying the timer without installing software |
-| [Windows x64 · ZIP · unsigned preview](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.1/Engagement-Timer-Free-3.4.0.1-Windows-x64-UNSIGNED-preview.zip) | Extract to a private local folder. Requires Edge WebView2 Runtime and .NET Framework 4.8. | A desktop window, system tray and optional daily backups |
+| [Portable Web · ZIP](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.2/Engagement-Timer-Free-3.4.0-Portable-Web-preview-2.zip) | Extract and open **engagement-timer.html** in a recent Edge or Chrome desktop browser. | Trying the timer without installing software |
+| [Windows x64 · ZIP · unsigned preview](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.2/Engagement-Timer-Free-3.4.0.2-Windows-x64-UNSIGNED-preview.zip) | Extract to a private local folder. Requires Edge WebView2 Runtime and .NET Framework 4.8. | A desktop window, system tray and optional daily backups |
 
 **Windows preview** · The EXE has no publisher signature. Windows or your organisation may block it. Follow device policy and security warnings. Use Portable Web where permitted.
 
-The two ZIPs above are the application downloads. GitHub’s automatically generated source archives contain only this documentation and screenshots. [SHA-256 checksums](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.1/SHA256SUMS.txt) verify file integrity.
+The two ZIPs above are the application downloads. GitHub’s automatically generated source archives contain only this documentation and screenshots. [SHA-256 checksums](https://github.com/whymen/engagement-timer-free/releases/download/v3.4.0-preview.2/SHA256SUMS.txt) verify file integrity.
 
 ## A day with the timer
 
